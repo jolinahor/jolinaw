@@ -1,0 +1,107 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jolina Wei Hor",
+    "section": "",
+    "text": "University of California, Los Angeles (Expected: June 2027)\nB.S. in Statistics and Data Science | Minor in Data Science Engineering\n\nTools: Jupyter, VS Code, Git, Tableau, Excel\nLanguages: Python (pandas, NumPy, scikit-learn, matplotlib, seaborn), R, SQL, C++\n\n\n\n\nData Consultant @ Gillespie Lab - UCLA Department of Geography\nUndergraduate Research Assistant @ Meyer Lab at UCLA\nCommittee Leader @ UCLA Facilities Committee\nBusiness Analyst Intern @ Bao Bao Learns Chinese LLC"
+  },
+  {
+    "objectID": "About.html",
+    "href": "About.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Hi, I’m Jolina!\nI use data to turn complex problems into clear, actionable insights.\nAt UCLA, I study Statistics and Data Science, where I build a strong foundation in statistical theory, data analysis, and practical applications. I focus on applying quantitative methods to meaningful problems and communicating insights to both technical and non-technical audiences.\nWhether it’s analyzing large datasets, building statistical models, or creating visualizations, I enjoy transforming data into solutions that are intuitive and impactful.\nFeel free to reach out to connect about data, tech, or creative projects. I love meeting new people!\nBeyond the screen, you’ll probably find me…\n\nCapturing moments and cool experiences through my camera\nHunting for the best food spots on Google Maps and Beli\nScrambling and finding the last few pieces to finish my latest puzzle project\n\n\n\nExperience\n\n\n\n\n\n\nGillespie Lab - UCLA Department of Geography | Data Consultant\n\n\n\n\n\n2025 - Present\n\nDevelop 150+ species-specific allometric equation s, adding 84 new models for California’s top 200 urban tree species aimed at improving biomass, carbon estimates, and canopy structure estimates, with research manuscript in progress\nClean and analyze 1M+ tree recordings from West Coast Arborists using biological and statistical QA methods (outlier filtering, cross-validation, quantile-based growth filters)\nEvaluate 5 model types across 10+ performance metrics (AIC, RMSE, R-squared) to identify best-fit equations\n\n\n\n\n\n\n\n\n\n\nMeyer Lab at UCLA | Undergraduate Research Assistant\n\n\n\n\n\n2024 - 2025\n\nWorked under Dr. Aaron Meyer using Python for data processing, cleaning, visualization, and debugging to support Pf2 research on cell-to-cell heterogeneity in barcoded cell lines\nUtilized Principal Components Analysis (PCA), Non-Negative Matrix Factorization (NMF), and decision tree models to identify key patterns and predict cellular responses\n\n\n\n\n\n\n\n\n\n\nUCLA Facilities Commission | Undergraduate Research Assistant\n\n\n\n\n\n2023 - Present\n\nLead weekly meetings with 15+ members to coordinate campus improvement and sustainability initiatives\nPlan and execute 6+ large-scale campus events per year (Pauley Pavilion Study Nights, Campus Appreciation), engaging 500+ students in inclusive and sustainable campus experiences\nDesigned and analyzed a campus scootering survey with 5000+ responses from student body, delivering insights for presentation at USAC council meeting to guide campus mobility policy\n\n\n\n\n\n\n\n\n\n\nBao Bao Learns Chinese LLC | Business Analyst Intern\n\n\n\n\n\n2023\n\nConducted competitive and market research on 15+ education brands , identifying key content and pricing opportunities for upcoming songbook series, resulting in a 22% increase in campaign reach"
+  },
+  {
+    "objectID": "index.html#hi-im-jolina",
+    "href": "index.html#hi-im-jolina",
+    "title": "Jolina Wei Hor",
+    "section": "",
+    "text": "University of California, Los Angeles (Expected: June 2027)\nB.S. in Statistics and Data Science | Minor in Data Science Engineering\n\nTools: Jupyter, VS Code, Git, Tableau, Excel\nLanguages: Python (pandas, NumPy, scikit-learn, matplotlib, seaborn), R, SQL, C++\n\n\n\n\nData Consultant @ Gillespie Lab - UCLA Department of Geography\nUndergraduate Research Assistant @ Meyer Lab at UCLA\nCommittee Leader @ UCLA Facilities Committee\nBusiness Analyst Intern @ Bao Bao Learns Chinese LLC"
+  },
+  {
+    "objectID": "About.html#beyond-the-screen-youll-probably-find-me",
+    "href": "About.html#beyond-the-screen-youll-probably-find-me",
+    "title": "About Me",
+    "section": "[ BEYOND THE SCREEN, YOU’LL PROBABLY FIND ME… ]",
+    "text": "[ BEYOND THE SCREEN, YOU’LL PROBABLY FIND ME… ]\n\n\nCapturing moments and cool experiences through my camera 📸\n\n\nHunting for the best food spots on Google Maps and Beli 😋\n\n\nTraveling to new places both local and international ✈️"
+  },
+  {
+    "objectID": "About.html#hi-im-jolina.",
+    "href": "About.html#hi-im-jolina.",
+    "title": "About Me",
+    "section": "",
+    "text": "I use data to turn complex problems into clear, actionable insights.\nAt UCLA, I study Statistics and Data Science, where I build a strong foundation in statistical theory, data analysis, and practical applications. I focus on applying quantitative methods to meaningful problems and communicating insights to both technical and non-technical audiences.\nWhether it’s analyzing large datasets, building statistical models, or creating visualizations, I enjoy transforming data into solutions that are intuitive and impactful.\nBeyond the screen, you’ll probably find me…\n\nCapturing moments and cool experiences through my camera\nHunting for the best food spots on Google Maps and Beli\nScrambling and finding the last few pieces to finish my latest puzzle project"
+  },
+  {
+    "objectID": "About.html#experience",
+    "href": "About.html#experience",
+    "title": "ABOUT ME",
+    "section": "",
+    "text": "Gillespie Lab - UCLA Department of Geography | Data Consultant\n\n\n\n\n\n2025 - Present\n\nDevelop 150+ species-specific allometric equation s, adding 84 new models for California’s top 200 urban tree species aimed at improving biomass, carbon estimates, and canopy structure estimates, with research manuscript in progress\nClean and analyze 1M+ tree recordings from West Coast Arborists using biological and statistical QA methods (outlier filtering, cross-validation, quantile-based growth filters)\nEvaluate 5 model types across 10+ performance metrics (AIC, RMSE, R-squared) to identify best-fit equations\n\n\n\n\n\n\n\n\n\n\nMeyer Lab at UCLA | Undergraduate Research Assistant\n\n\n\n\n\n2024 - 2025\n\nWorked under Dr. Aaron Meyer using Python for data processing, cleaning, visualization, and debugging to support Pf2 research on cell-to-cell heterogeneity in barcoded cell lines\nUtilized Principal Components Analysis (PCA), Non-Negative Matrix Factorization (NMF), and decision tree models to identify key patterns and predict cellular responses\n\n\n\n\n\n\n\n\n\n\nUCLA Facilities Commission | Undergraduate Research Assistant\n\n\n\n\n\n2023 - Present\n\nLead weekly meetings with 15+ members to coordinate campus improvement and sustainability initiatives\nPlan and execute 6+ large-scale campus events per year (Pauley Pavilion Study Nights, Campus Appreciation), engaging 500+ students in inclusive and sustainable campus experiences\nDesigned and analyzed a campus scootering survey with 5000+ responses from student body, delivering insights for presentation at USAC council meeting to guide campus mobility policy\n\n\n\n\n\n\n\n\n\n\nBao Bao Learns Chinese LLC | Business Analyst Intern\n\n\n\n\n\n2023\n\nConducted competitive and market research on 15+ education brands , identifying key content and pricing opportunities for upcoming songbook series, resulting in a 22% increase in campaign reach"
+  },
+  {
+    "objectID": "About.html#relevant-coursework",
+    "href": "About.html#relevant-coursework",
+    "title": "About Me",
+    "section": "Relevant Coursework",
+    "text": "Relevant Coursework"
+  },
+  {
+    "objectID": "About.html#hi-im-jolina",
+    "href": "About.html#hi-im-jolina",
+    "title": "ABOUT ME",
+    "section": "",
+    "text": "I use data to turn complex problems into clear, actionable insights.\nAt UCLA, I study Statistics and Data Science, where I build a strong foundation in statistical theory, data analysis, and practical applications. I focus on applying quantitative methods to meaningful problems and communicating insights to both technical and non-technical audiences.\nWhether it’s analyzing large datasets, building statistical models, or creating visualizations, I enjoy transforming data into solutions that are intuitive and impactful.\nBeyond the screen, you’ll probably find me…\n\nCapturing moments and cool experiences through my camera\nHunting for the best food spots on Google Maps and Beli\nScrambling and finding the last few pieces to finish my latest puzzle project"
+  },
+  {
+    "objectID": "works.html",
+    "href": "works.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Translating data complexity into practical, meaningful insights\n\nCoursework\n\n\n\n\n\n\nPredicting Customer Household Size from Purchasing Behavior Using ML Models\n\n\n\n\n\n2025\n\nKaggle Competition for UCLA’s STATS 101C Course - Introduction to Statistical Modeling and Data Mining\nUse purchase histories from 5,027 U.S. Amazon customers (2018–2022, 1.8M+ transactions) to build regression and tree-based models for predicting customer household size\nPerformed EDA, feature engineering, to create linear, regularized, random forest, and gradient boosted models to capture behavioral patterns linked to household composition\n\n\n\n\n\n\n\n\n\n\nTravel Through Data: COVID-19 Policies and Tourism Recovery\n\n\n\n\n\n2025\n\nFinal Project for UCLA’s DGT HUM 101 Course - Introduction to Digital Humanities\n\nTravel Through Data\n\n\n\n\n\n\n\n\n\nCase Study on COVID-19 Misinformation\n\n\n\n\n\n2025\n\nFinal Project for UCLA’s COMM 188C Course - Data Science for Social Good\nApplied NLP and machine learning through the classification of 100K+ COVID-19-related posts on real or fake news\nEngineered linguistic and structural features (sentiment, hashtags, length, links, TF-IDF) to improve model accuracy, training a Random Forest (94% accuracy) and using SHAP , Gini, and permutation importance to identify key predictors\n\n\n\n\n\n\nCompetitions\n\n\n\n\n\n\nCommercial Real Estate Leasing Analysis\n\n\n\n\n\n2025\n\nSubmission for UCLA Datafest 2025 with Savills\nAnalyzed 200K+ proprietary Savills commercial leasing records (2018–2024) to predict growth in healthcare-sector leases, building time-series and classification model that improved AUC from 46% (2020) to 90% (2024) and identified high-potential markets\nIntegrated U.S. Census (2010–2020) aging-population data to develop metric “ opportunity score ” (% growth in 65+ population per healthcare lease square foot), identifying underserved, high-growth states and validating model predictions\n\n\n\n\n\n\n\n\n\n\nPredicting Reddit Virality\n\n\n\n\n\n2025\n\nSubmission for UCLA Statistics Club Winter 2025 Datathon\nAnalyzed 13,100 Reddit posts in Python; predicted virality with a Random Forest model using standardized engagement metrics.\nPerformed EDA, feature engineering, sentiment analysis, and data cleaning to identify key drivers of high engagement.\nAwarded “Excellence in Data Analysis” for clear, data-driven storytelling and insights."
+  },
+  {
+    "objectID": "Resume.html",
+    "href": "Resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Your browser does not support embedded PDFs. You can &lt;a href=\"resume.pdf\"&gt;download the PDF&lt;/a&gt; instead."
+  },
+  {
+    "objectID": "works.html#predicting-customer-household-size-from-purchasing-behavior-using-ml-models",
+    "href": "works.html#predicting-customer-household-size-from-purchasing-behavior-using-ml-models",
+    "title": "Works",
+    "section": "",
+    "text": "2025\n\nKaggle Competition for UCLA’s STATS 101C Course - Introduction to Statistical Modeling and Data Mining\n\nThis project uses purchase histories from 5,027 U.S. Amazon customers (2018–2022, 1.8M+ transactions) to build regression and tree-based models for predicting customer household size. Exploratory data analysis and feature engineering are combined with linear, regularized, random forest, and gradient boosted models to capture behavioral patterns linked to household composition."
+  },
+  {
+    "objectID": "works.html#travel-through-data-covid-19-policies-and-tourism-recovery",
+    "href": "works.html#travel-through-data-covid-19-policies-and-tourism-recovery",
+    "title": "Works",
+    "section": "Travel Through Data: COVID-19 Policies and Tourism Recovery",
+    "text": "Travel Through Data: COVID-19 Policies and Tourism Recovery\n2025\n\nFinal Project for UCLA’s DGT HUM 101 Course - Introduction to Digital Humanities\n\nTravel Through Data"
+  },
+  {
+    "objectID": "works.html#case-study-on-covid-19-misinformation",
+    "href": "works.html#case-study-on-covid-19-misinformation",
+    "title": "Works",
+    "section": "Case Study on COVID-19 Misinformation",
+    "text": "Case Study on COVID-19 Misinformation\n2025\n\nFinal Project for UCLA’s COMM 188C Course - Data Science for Social Good\nApplied NLP and machine learning through the classification of 100K+ COVID-19-related posts on real or fake news\nEngineered linguistic and structural features (sentiment, hashtags, length, links, TF-IDF) to improve model accuracy, training a Random Forest (94% accuracy) and using SHAP , Gini, and permutation importance to identify key predictors"
+  },
+  {
+    "objectID": "works.html#commercial-real-estate-leasing-analysis",
+    "href": "works.html#commercial-real-estate-leasing-analysis",
+    "title": "Works",
+    "section": "Commercial Real Estate Leasing Analysis",
+    "text": "Commercial Real Estate Leasing Analysis\n2025\n\nSubmission for UCLA Datafest 2025 with Savills\nAnalyzed 200K+ proprietary Savills commercial leasing records (2018–2024) to predict growth in healthcare-sector leases, building time-series and classification model that improved AUC from 46% (2020) to 90% (2024) and identified high-potential markets\nIntegrated U.S. Census (2010–2020) aging-population data to develop metric “ opportunity score ” (% growth in 65+ population per healthcare lease square foot), identifying underserved, high-growth states and validating model predictions"
+  },
+  {
+    "objectID": "works.html#predicting-reddit-virality",
+    "href": "works.html#predicting-reddit-virality",
+    "title": "Works",
+    "section": "Predicting Reddit Virality",
+    "text": "Predicting Reddit Virality\n2025\n\nSubmission for UCLA Statistics Club Winter 2025 Datathon\nAnalyzed 13,100 Reddit posts in Python; predicted virality with a Random Forest model using standardized engagement metrics.\nPerformed EDA, feature engineering, sentiment analysis, and data cleaning to identify key drivers of high engagement.\nAwarded “Excellence in Data Analysis” for clear, data-driven storytelling and insights."
+  }
+]

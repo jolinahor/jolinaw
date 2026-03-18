@@ -1,0 +1,86 @@
+---
+title: "Projects"
+about:
+  template: solana
+  links:
+    - icon: github
+      text: GitHub
+      href: "https://github.com/jolinahor"
+page-layout: full
+---
+
+Translating complex data into practical, meaningful insights
+
+### Coursework
+
+::: {.callout appearance="minimal" class="callout-minimal" collapse="true"}
+
+### Predicting Customer Household Size from Purchasing Behavior Using ML Models 
+
+**2025**
+
+* Kaggle Competition for UCLA’s STATS 101C Course - Introduction to Statistical Modeling and Data Mining
+
+* Use purchase histories from 5,027 U.S. Amazon customers (2018–2022, 1.8M+ transactions) to build regression and tree-based models for predicting customer household size
+
+* Performed EDA, feature engineering, to create linear, regularized, random forest, and gradient boosted models to capture behavioral patterns linked to household composition
+
+:::
+
+::: {.callout appearance="minimal" class="callout-minimal" collapse="true"}
+
+### Travel Through Data: COVID-19 Policies and Tourism Recovery
+
+**2025**
+
+* Final Project for UCLA's DGT HUM 101 Course - Introduction to Digital Humanities
+
+[Travel Through Data](https://travelthroughdata.humspace.ucla.edu/)
+
+:::
+
+::: {.callout appearance="minimal" class="callout-minimal" collapse="true"}
+
+### Case Study on COVID-19 Misinformation
+
+**2025**
+
+* Final Project for UCLA's COMM 188C Course - Data Science for Social Good
+
+* Applied NLP and machine learning through the classification of 100K+ COVID-19-related posts on real or fake news 
+
+* Engineered linguistic and structural features (sentiment, hashtags, length, links, TF-IDF) to improve model accuracy, training a Random Forest (94% accuracy) and using SHAP , Gini, and permutation importance to identify key predictors
+
+:::
+
+### Competitions
+
+::: {.callout appearance="minimal" class="callout-minimal" collapse="true"}
+
+### Commercial Real Estate Leasing Analysis 
+
+**2025**
+
+* Submission for UCLA Datafest 2025 with Savills
+
+* Analyzed 200K+ proprietary Savills commercial leasing records (2018–2024) to predict growth in healthcare-sector leases, building time-series and classification model that improved AUC from 46% (2020) to 90% (2024) and identified high-potential markets 
+
+* Integrated U.S. Census (2010–2020) aging-population data to develop metric “ opportunity score ” (% growth in 65+ population per healthcare lease square foot), identifying underserved, high-growth states and validating model predictions
+
+:::
+
+::: {.callout appearance="minimal" class="callout-minimal" collapse="true"}
+
+### Predicting Reddit Virality
+
+**2025**
+
+* Submission for UCLA Statistics Club Winter 2025 Datathon
+
+* Analyzed 13,100 Reddit posts in Python; predicted virality with a Random Forest model using standardized engagement metrics.
+
+* Performed EDA, feature engineering, sentiment analysis, and data cleaning to identify key drivers of high engagement.
+
+* Awarded “Excellence in Data Analysis” for clear, data-driven storytelling and insights.
+
+:::

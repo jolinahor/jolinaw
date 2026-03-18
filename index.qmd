@@ -1,0 +1,35 @@
+---
+title: "Jolina Wei Hor"
+image: "profile.jpg"
+
+about:
+  template: trestles
+  image-width: 20em       # size of profile image
+  image-shape: rounded    # shape: rectangle, round, rounded
+  links:
+    - icon: github
+      text: GitHub
+      href: "https://github.com/jolinahor"
+    - icon: linkedin
+      text: LinkedIn
+      href: "https://linkedin.com/in/jolinahor"
+    - icon: envelope
+      text: Gmail
+      href: "mailto:jolinahor@ucla.edu"
+page-layout: full
+---
+
+## Hi, I’m Jolina!
+
+#### Education
+University of California, Los Angeles (Expected: June 2027) \
+B.S. in Statistics and Data Science | Minor in Data Science Engineering
+
+- Tools: Jupyter, VS Code, Git, Tableau, Excel
+- Languages: Python (pandas, NumPy, scikit-learn, matplotlib, seaborn), R, SQL, C++
+
+#### Experience
+Data Consultant @ Gillespie Lab - UCLA Department of Geography \
+Undergraduate Research Assistant @ Meyer Lab at UCLA \
+Committee Leader @ UCLA Facilities Committee \
+Business Analyst Intern @ Bao Bao Learns Chinese LLC

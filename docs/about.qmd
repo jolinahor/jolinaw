@@ -1,0 +1,13 @@
+---
+title: "About Me"
+---
+
+Hi, I'm Jolina.
+
+I use data to turn complex problems into clear, actionable insights.
+
+At UCLA, I study Statistics and Data Science, where I build a strong foundation in statistical theory, data analysis, and practical applications. I focus on applying quantitative methods to meaningful problems and communicating insights to both technical and non-technical audiences.
+
+Whether it's analyzing large datasets, building statistical models, or creating visualizations, I enjoy transforming data into solutions that are intuitive and impactful.
+
+Beyond the screen, you'll probably find me... \* Capturing moments and cool experiences through my camera \* Hunting for the best food spots on Google Maps and Beli \* Scrambling and finding the last few pieces to finish my latest puzzle project

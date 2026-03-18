@@ -1,0 +1,79 @@
+---
+title: "About Me"
+about:
+  template: solana
+  links:
+    - icon: github
+      text: GitHub
+      href: "https://github.com/jolinahor"
+    - icon: linkedin
+      text: LinkedIn
+      href: "https://linkedin.com/in/jolinahor"
+    - icon: envelope
+      text: Gmail
+      href: "mailto:jolinahor@ucla.edu"
+page-layout: full
+---
+### Hi, I’m Jolina!
+
+I use data to turn complex problems into clear, actionable insights.
+
+At UCLA, I study Statistics and Data Science, where I build a strong foundation in statistical theory, data analysis, and practical applications. I focus on applying quantitative methods to meaningful problems and communicating insights to both technical and non-technical audiences.
+
+Whether it’s analyzing large datasets, building statistical models, or creating visualizations, I enjoy transforming data into solutions that are intuitive and impactful.
+
+Feel free to reach out to connect about data, tech, or creative projects. I love meeting new people!
+
+Beyond the screen, you’ll probably find me…
+
+- Capturing moments and cool experiences through my camera
+- Hunting for the best food spots on Google Maps and Beli
+- Scrambling and finding the last few pieces to finish my latest puzzle project
+
+### Experience
+
+::: {.callout appearance="minimal" class="callout-minimal" collapse="true"}
+
+# Gillespie Lab - UCLA Department of Geography | Data Consultant
+
+**2025 - Present**
+
+* Develop 150+ species-specific allometric equation s, adding 84 new models for California’s top 200 urban tree species aimed at improving biomass, carbon estimates, and canopy structure estimates, with research manuscript in progress 
+
+* Clean and analyze 1M+ tree recordings from West Coast Arborists using biological and statistical QA methods (outlier filtering, cross-validation, quantile-based growth filters)
+
+* Evaluate 5 model types across 10+ performance metrics (AIC, RMSE, R-squared) to identify best-fit equations
+:::
+
+::: {.callout appearance="minimal" class="callout-minimal" collapse="true"}
+
+# Meyer Lab at UCLA | Undergraduate Research Assistant
+
+**2024 - 2025**
+
+* Worked under Dr. Aaron Meyer using Python for data processing, cleaning, visualization, and debugging to support Pf2 research on cell-to-cell heterogeneity in barcoded cell lines
+
+* Utilized Principal Components Analysis (PCA), Non-Negative Matrix Factorization (NMF), and decision tree models to identify key patterns and predict cellular responses
+:::
+
+::: {.callout appearance="minimal" class="callout-minimal" collapse="true"}
+
+# UCLA Facilities Commission | Undergraduate Research Assistant
+
+**2023 - Present**
+
+* Lead weekly meetings with 15+ members to coordinate campus improvement and sustainability initiatives 
+
+* Plan and execute 6+ large-scale campus events per year (Pauley Pavilion Study Nights, Campus Appreciation), engaging 500+ students in inclusive and sustainable campus experiences 
+
+* Designed and analyzed a campus scootering survey with 5000+ responses from student body, delivering insights for presentation at USAC council meeting to guide campus mobility policy
+:::
+
+::: {.callout appearance="minimal" class="callout-minimal" collapse="true"}
+# Bao Bao Learns Chinese LLC | Business Analyst Intern
+
+**2023**
+
+* Conducted competitive and market research on 15+ education brands , identifying key content and pricing opportunities for upcoming songbook series, resulting in a 22% increase in campaign reach
+
+:::

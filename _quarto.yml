@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Jolina Wei Hor"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: About.qmd
+        text: About
+      - href: works.qmd
+        text: Projects
+      - href: Resume.qmd
+        text: Resume
+    right:
+      - icon: github
+        href: "https://github.com/jolinahor"
+      - icon: linkedin
+        href: "https://www.linkedin.com/in/jolinahor/"
+      - icon: envelope
+        href: "mailto:jolinahor@ucla.edu"
+
+format:
+  html:
+    theme: lux
+    css: styles.css
+    toc: false
+
+editor: visual
